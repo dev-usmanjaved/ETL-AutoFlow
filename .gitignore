@@ -7,3 +7,5 @@ dags/__pycache__/
 
 # Ignore Docker artifacts
 Dockerfile
+config.bat
+node_modules
